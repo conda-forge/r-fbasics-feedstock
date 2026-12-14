@@ -3,7 +3,7 @@
 
 package:
   name: r-fbasics
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: d2af0b19cfc964838f0c8d0f0a0a4416f61c14a733d80c501ca990c264210edd
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
